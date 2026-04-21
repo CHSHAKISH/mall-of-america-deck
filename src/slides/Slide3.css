@@ -1,0 +1,245 @@
+/* ============================================
+   SLIDE 3 — RETAIL & LUXURY
+   ============================================ */
+
+.slide-3 {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hero */
+.slide3__hero {
+  position: relative;
+  height: 60vh;
+  min-height: 400px;
+  overflow: hidden;
+}
+
+.slide3__hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.slide3__hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(8,8,16,0.3) 0%,
+    rgba(8,8,16,0.4) 40%,
+    var(--black) 100%
+  );
+}
+
+.slide3__hero-content {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  padding-bottom: 48px;
+}
+
+.slide3__hero-content h2 {
+  margin: 12px 0 16px;
+}
+
+.slide3__hero-sub {
+  max-width: 50ch;
+  font-size: 1.05rem;
+}
+
+/* Body */
+.slide3__body {
+  padding-top: 80px;
+  padding-bottom: 120px;
+}
+
+.slide3__section-title {
+  font-size: 1.5rem;
+  margin-bottom: 32px;
+}
+
+/* Category grid */
+.slide3__categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 80px;
+}
+
+.slide3__cat-card {
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  box-sizing: border-box;
+  transition: transform var(--dur-med) var(--ease-out), border-color var(--dur-med);
+  cursor: default;
+}
+
+.slide3__cat-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(201,168,76,0.2);
+}
+
+/* Gold top accent */
+.slide3__cat-card::before {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  border-radius: 2px;
+  margin-bottom: 12px;
+  opacity: 0.6;
+}
+
+.slide3__cat-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.slide3__cat-count {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.slide3__cat-name {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.slide3__cat-brands {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Opportunities */
+.slide3__opp-header {
+  margin-bottom: 32px;
+}
+
+.slide3__opp-header h3 {
+  font-size: 1.75rem;
+  margin-bottom: 8px;
+}
+
+.slide3__opportunities {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.slide3__opp-card {
+  padding: 36px 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  transition: transform var(--dur-med) var(--ease-out), box-shadow var(--dur-med);
+}
+
+.slide3__opp-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-gold);
+}
+
+.slide3__opp-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, rgba(201,168,76,0.15), rgba(201,168,76,0.05));
+  border: 1px solid rgba(201,168,76,0.3);
+  color: var(--gold);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.slide3__opp-title {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.slide3__opp-desc {
+  font-size: 0.9rem;
+  margin-bottom: 28px;
+  flex: 1;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.slide3__opp-size {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding-top: 20px;
+  border-top: 1px solid var(--glass-border);
+}
+
+.slide3__opp-from {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.slide3__opp-val {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.slide3__opp-unit {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* CTA banner */
+.slide3__cta-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 40px 48px;
+  background: linear-gradient(135deg, rgba(201,168,76,0.08), rgba(201,168,76,0.02));
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius: var(--radius-xl);
+  flex-wrap: wrap;
+}
+
+.slide3__cta-text h3 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.slide3__cta-text p {
+  font-size: 0.9rem;
+  max-width: 60ch;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .slide3__categories { grid-template-columns: repeat(2, 1fr); }
+  .slide3__opportunities { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .slide3__hero { height: 45vh; }
+  .slide3__body { padding-top: 48px; padding-bottom: 80px; }
+  .slide3__cta-banner { flex-direction: column; text-align: center; padding: 32px 24px; }
+}

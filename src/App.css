@@ -1,0 +1,26 @@
+/* ============================================
+   APP SHELL STYLES
+   ============================================ */
+
+.app {
+  width: 100%;
+  min-height: 100svh;
+  background: var(--black);
+  position: relative;
+}
+
+/* Each slide as a section */
+.slide {
+  width: 100%;
+  position: relative;
+}
+
+/* Smooth section transitions */
+.slide + .slide {
+  /* Sections naturally flow */
+}
+
+/* Ensure sections don't have unintended overflow */
+* {
+  box-sizing: border-box;
+}

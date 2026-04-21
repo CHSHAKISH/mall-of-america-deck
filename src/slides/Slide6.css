@@ -1,0 +1,445 @@
+/* ============================================
+   SLIDE 6 — EVENTS & PLATFORM
+   ============================================ */
+
+.slide-6 {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hero */
+.slide6__hero {
+  position: relative;
+  height: 65vh;
+  min-height: 450px;
+  overflow: hidden;
+}
+
+.slide6__hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.slide6__hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(8,8,16,0.4) 0%,
+    rgba(8,8,16,0.5) 30%,
+    var(--black) 100%
+  );
+}
+
+.slide6__hero-content {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  padding-bottom: 48px;
+}
+
+.slide6__hero-content h2 {
+  margin: 12px 0 32px;
+}
+
+.slide6__hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.slide6__hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.slide6__hero-stat-val {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.slide6__hero-stat-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.slide6__hero-stat-div {
+  width: 1px;
+  height: 48px;
+  background: var(--glass-border);
+}
+
+/* Body */
+.slide6__body {
+  padding-top: 80px;
+  padding-bottom: 0;
+}
+
+/* CTA cards */
+.slide6__cta-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 80px;
+}
+
+.slide6__cta-card {
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  box-sizing: border-box;
+  transition: transform var(--dur-med) var(--ease-out), box-shadow var(--dur-med);
+  position: relative;
+  overflow: hidden;
+}
+
+.slide6__cta-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--card-color);
+  opacity: 0.6;
+}
+
+.slide6__cta-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.4);
+}
+
+.slide6__cta-icon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.slide6__cta-title {
+  font-size: 1.3rem;
+}
+
+.slide6__cta-desc {
+  font-size: 0.9rem;
+  flex: 1;
+  line-height: 1.75;
+  color: var(--text-secondary);
+}
+
+.slide6__cta-divider {
+  height: 1px;
+  background: var(--glass-border);
+  margin-top: 4px;
+}
+
+.slide6__cta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--card-color);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-top: 8px;
+  transition: gap var(--dur-fast);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+.slide6__cta-link:hover {
+  gap: 12px;
+}
+
+/* Event types */
+.slide6__section-title {
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+}
+
+.slide6__event-types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 64px;
+}
+
+.slide6__event-type {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border-radius: 50px;
+  transition: all var(--dur-med) var(--ease-out);
+}
+
+.slide6__event-type:hover {
+  border-color: rgba(201,168,76,0.3);
+  color: var(--text-primary);
+  transform: translateY(-2px);
+}
+
+/* Venues */
+.slide6__venues {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 80px;
+}
+
+.slide6__venue {
+  padding: 32px;
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  transition: transform var(--dur-med) var(--ease-out);
+}
+
+.slide6__venue:hover {
+  transform: translateY(-3px);
+}
+
+.slide6__venue-cap {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 80px;
+  padding: 16px 20px;
+  background: rgba(201,168,76,0.06);
+  border: 1px solid rgba(201,168,76,0.15);
+  border-radius: var(--radius-md);
+}
+
+.slide6__venue-cap-val {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.slide6__venue-cap-label {
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.slide6__venue-name {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.slide6__venue-desc {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+/* Contact */
+.slide6__contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 80px 0 100px;
+  align-items: start;
+  border-top: 1px solid var(--glass-border);
+}
+
+.slide6__contact-left h2 {
+  margin: 12px 0 20px;
+  font-size: clamp(1.8rem, 3vw, 3rem);
+}
+
+.slide6__contact-left > p {
+  font-size: 0.95rem;
+  margin-bottom: 28px;
+}
+
+.slide6__contact-perks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.slide6__contact-perks li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* Form */
+.slide6__form {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.slide6__form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.slide6__form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.slide6__form-group label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.slide6__form-group input,
+.slide6__form-group select,
+.slide6__form-group textarea {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  padding: 12px 16px;
+  transition: border-color var(--dur-fast), box-shadow var(--dur-fast);
+  width: 100%;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.slide6__form-group input::placeholder,
+.slide6__form-group textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.slide6__form-group input:focus,
+.slide6__form-group select:focus,
+.slide6__form-group textarea:focus {
+  border-color: rgba(201,168,76,0.5);
+  box-shadow: 0 0 0 3px rgba(201,168,76,0.1);
+}
+
+.slide6__form-group select option {
+  background: var(--dark-3);
+  color: var(--text-primary);
+}
+
+.slide6__form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.slide6__submit {
+  width: 100%;
+  justify-content: center;
+  padding: 16px;
+  font-size: 0.95rem;
+}
+
+/* Success state */
+.slide6__success {
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.slide6__success-icon {
+  font-size: 3rem;
+}
+
+.slide6__success h3 {
+  font-size: 1.5rem;
+}
+
+/* Footer */
+.slide6__footer {
+  background: var(--dark-2);
+  border-top: 1px solid var(--glass-border);
+  padding: 32px 0;
+}
+
+.slide6__footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.slide6__footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.slide6__footer-logo-mark {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.1rem;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+}
+
+.slide6__footer-logo > span:last-child {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.slide6__footer-copy {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.slide6__footer-disclaimer {
+  font-size: 0.68rem;
+  color: rgba(240,237,232,0.2);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .slide6__cta-cards { grid-template-columns: 1fr; }
+  .slide6__contact { grid-template-columns: 1fr; gap: 48px; }
+  .slide6__venues { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .slide6__hero { height: 55vh; }
+  .slide6__hero-stats { gap: 20px; }
+  .slide6__hero-stat-div { display: none; }
+  .slide6__form { padding: 28px 24px; }
+  .slide6__form-row { grid-template-columns: 1fr; }
+  .slide6__contact { padding: 48px 0 80px; }
+}

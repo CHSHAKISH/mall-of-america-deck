@@ -1,0 +1,214 @@
+/* ============================================
+   SLIDE 4 — DINING & LIFESTYLE
+   ============================================ */
+
+.slide-4 {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 120px;
+}
+
+/* Split layout */
+.slide4__split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 70vh;
+}
+
+/* Image column */
+.slide4__image-col {
+  position: relative;
+  overflow: hidden;
+}
+
+.slide4__image-wrap {
+  position: relative;
+  height: 100%;
+  min-height: 500px;
+}
+
+.slide4__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.8s var(--ease-out);
+}
+
+.slide4__image-col:hover .slide4__img {
+  transform: scale(1.03);
+}
+
+.slide4__image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, transparent 60%, var(--black) 100%),
+              linear-gradient(to bottom, transparent 50%, rgba(8,8,16,0.4) 100%);
+}
+
+.slide4__image-stat {
+  position: absolute;
+  bottom: 48px;
+  left: 40px;
+  padding: 20px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 120px;
+}
+
+.slide4__image-stat-val {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.slide4__image-stat-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Content column */
+.slide4__content-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 64px 80px 72px;
+  background: var(--dark);
+  gap: 32px;
+}
+
+.slide4__content-col h2 {
+  margin: 12px 0 16px;
+}
+
+.slide4__intro {
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+/* Dwell card */
+.slide4__dwell-card {
+  padding: 28px;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.slide4__dwell-viz {
+  flex-shrink: 0;
+  width: 8px;
+  height: 80px;
+  background: var(--dark-4);
+  border-radius: 4px;
+  position: relative;
+  overflow: visible;
+}
+
+.slide4__dwell-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 8px;
+  height: var(--pct);
+  background: linear-gradient(to top, var(--gold-light), var(--gold));
+  border-radius: 4px;
+  transition: height 1.5s var(--ease-out);
+}
+
+.slide4__dwell-tip {
+  position: absolute;
+  top: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.slide4__dwell-text h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.slide4__dwell-text p {
+  font-size: 0.85rem;
+}
+
+/* Partner CTA */
+.slide4__partner-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.slide4__partner-text {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* Categories */
+.slide4__categories-section {
+  padding-top: 80px;
+}
+
+.slide4__cat-title {
+  font-size: 1.5rem;
+  margin-bottom: 32px;
+}
+
+.slide4__categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.slide4__cat-card {
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: transform var(--dur-med) var(--ease-out), border-color var(--dur-med);
+}
+
+.slide4__cat-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(201,168,76,0.2);
+}
+
+.slide4__cat-icon {
+  font-size: 1.5rem;
+  margin-bottom: 2px;
+}
+
+.slide4__cat-name {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.slide4__cat-examples {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .slide4__split { grid-template-columns: 1fr; }
+  .slide4__image-col { height: 50vh; }
+  .slide4__content-col { padding: 48px 40px; }
+  .slide4__categories { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .slide4__content-col { padding: 40px 24px; }
+  .slide4__categories { grid-template-columns: repeat(2, 1fr); }
+}

@@ -1,0 +1,236 @@
+/* ============================================
+   SLIDE 5 — ATTRACTIONS & ENTERTAINMENT
+   ============================================ */
+
+.slide-5 {
+  position: relative;
+  padding-bottom: 120px;
+  overflow: hidden;
+}
+
+.slide5__header-wrap {
+  padding-top: calc(var(--nav-height) + 80px);
+}
+
+.slide5__header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.slide5__header h2 {
+  margin: 12px 0 16px;
+}
+
+.slide5__intro {
+  max-width: 55ch;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* Tabs */
+.slide5__tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+
+.slide5__tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 50px;
+  color: var(--text-secondary);
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--dur-med) var(--ease-out);
+}
+
+.slide5__tab:hover {
+  background: var(--glass-hover);
+  color: var(--text-primary);
+}
+
+.slide5__tab--active {
+  background: linear-gradient(135deg, rgba(201,168,76,0.15), rgba(201,168,76,0.05));
+  border-color: rgba(201,168,76,0.4);
+  color: var(--gold);
+  box-shadow: 0 0 20px rgba(201,168,76,0.15);
+}
+
+.slide5__tab-icon {
+  font-size: 1rem;
+}
+
+/* Panel */
+.slide5__panel {
+  background: var(--dark-2);
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--glass-border);
+  margin-bottom: 48px;
+}
+
+.slide5__panel-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  padding-top: 64px;
+  padding-bottom: 64px;
+  align-items: center;
+}
+
+.slide5__panel-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(var(--attr-color, 201,168,76), 0.1);
+  border: 1px solid rgba(var(--attr-color, 201,168,76), 0.25);
+  color: var(--attr-color, var(--gold));
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.slide5__panel-name {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  margin-bottom: 16px;
+}
+
+.slide5__panel-desc {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.slide5__panel-stats {
+  display: flex;
+  gap: 32px;
+}
+
+.slide5__panel-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.slide5__panel-stat-val {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.slide5__panel-stat-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Image */
+.slide5__panel-image {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+}
+
+.slide5__panel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-out);
+}
+
+.slide5__panel-image:hover .slide5__panel-img {
+  transform: scale(1.04);
+}
+
+/* No-image grid */
+.slide5__panel-no-img {
+  width: 100%;
+  height: 100%;
+  background: var(--dark-3);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.slide5__ent-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  width: 100%;
+}
+
+.slide5__ent-item {
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  transition: transform var(--dur-med) var(--ease-out);
+}
+
+.slide5__ent-item:hover {
+  transform: translateY(-3px);
+}
+
+.slide5__ent-icon {
+  font-size: 1.5rem;
+}
+
+.slide5__ent-label {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* Why it matters */
+.slide5__why {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  padding: 40px 48px;
+}
+
+.slide5__why-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.slide5__why h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.slide5__why p {
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .slide5__panel-inner { grid-template-columns: 1fr; gap: 40px; }
+}
+
+@media (max-width: 768px) {
+  .slide5__tabs { justify-content: flex-start; overflow-x: auto; padding-bottom: 8px; flex-wrap: nowrap; }
+  .slide5__ent-grid { grid-template-columns: repeat(2, 1fr); }
+  .slide5__why { flex-direction: column; padding: 32px 24px; }
+}
