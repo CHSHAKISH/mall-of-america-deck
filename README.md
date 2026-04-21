@@ -2,8 +2,8 @@
 
 > A fully interactive, browser-based sales deck for Mall of America built as a screening assignment for Liat.ai.
 
-**Live URL**: *(deploy to Vercel and add link here)*  
-**Contact**: medi@liat.ai
+**Live URL**: [*(Live Demo)* ](https://mall-of-america-deck-wheat.vercel.app/) 
+
 
 ---
 
@@ -133,13 +133,6 @@ src/
 
 - **Antigravity (Google DeepMind)** 
 - **AI Image Generation** — All 6 imagery assets (MOA interior, retail, dining, attractions, aquarium, events) generated using AI image generation, no stock photography
-
----
-
-## 📬 Submission
-
-Built for: **Liat.ai Screening Assignment**  
-Submit to: **medi@liat.ai** with live URL + GitHub repo link
 
 ---
 
